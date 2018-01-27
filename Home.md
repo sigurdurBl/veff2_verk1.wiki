@@ -33,4 +33,6 @@ f
 * uWSGI is a software application sem "miðar  að því að þróa fullt stafla til að byggja upp
   hosting services"
 4.
-
+5.
+ 
+pip er pakka stjórnun kerfi notað til að setja upp og stjórna hugbúnaðarpakka
